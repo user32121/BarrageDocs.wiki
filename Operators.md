@@ -7,8 +7,8 @@ MAX 3 10
 ***
 
 This is a list of all currently implemented operators  
-Note: all tokens (operators and operands) need to be space-separated.  
-Note 2: trigonometric functions are in degrees
+Note: all tokens (operators and operands) need to be space-separated  
+Note 2: trigonometric functions are in degrees  
 
 Operator | Operand Count | Description
 ---|---|---
