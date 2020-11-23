@@ -9,7 +9,7 @@ MAX 3 10
 This is a list of all currently implemented operators  
 Note: all tokens (operators and operands) need to be space-separated.  
 
-Operator | Operands | Function
+Operator | Operands | Description
 ---|---|---
 `(` | NA | left parentheses
 `)` | NA | right parentheses
@@ -41,4 +41,4 @@ Operator | Operands | Function
 `ACOS` | 1 | inverse cosine
 `ATAN` | 2 | inverse tangent
 
-where **Operator** is the name used, **Operands** is the number of operators, and **Function** is the function it performs
+where **Operator** is the name used, **Operands** is the number of operators, and **Description** is the function it performs
