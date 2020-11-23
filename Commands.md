@@ -18,3 +18,13 @@ Command | Parameters | Description
 `visual`|0|enables visual mode where the player can't lose
 `freeze`|1|freezes the player for `#1` seconds
 `:name`|NA|creates a label with the name "name"
+
+***
+### The proj command
+This command can take any of the following parameters, but should be in the PROPERTY=EQUATION format  
+for example:
+```
+proj|tags=circle|speed=3|angle=15.1 * n
+```
+Property|Description
+---|---
