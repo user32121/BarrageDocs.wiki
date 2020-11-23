@@ -11,3 +11,9 @@ wait|1
 gotoIf|0|1
 ```
 
+### General Syntax
+Each line has a command and parameters separated by '|' characters.  
+Parameters passed to a command are in the form of an equation
+Most commands take position based parameters, but proj takes parameters in a PROPERTY=EQUATION format.  
+
+Comments are indicated by '#'. The # symbol must be at the beginning of the line.
