@@ -5,8 +5,8 @@ wait|60
 ```
 
 ***
-Command is the specific name. Parameters is the parameter count. In Description, `#1` or `#2` refers to the values after evaluating the parameters
-Command | Parameters | Description
+
+Command | Parameter Count | Description
 --- | --- | ---
 `proj`|NA|spawns a projectile
 `wait`|1|pauses the script for `#1` frames
@@ -21,10 +21,25 @@ Command | Parameters | Description
 
 ***
 ### The proj command
-This command can take any of the following parameters, but should be in the PROPERTY=EQUATION format  
-for example:
+example:
 ```
 proj|tags=circle|speed=3|angle=15.1 * n
 ```
+This command can take any of the following parameters, but should be in the PROPERTY=EQUATION format  
 Property|Description
 ---|---
+tags|a list of tags
+angle|the angle of movement in degrees (counterclockwise from the right)
+speed|
+xPos|
+yPos|
+xVel|
+yVel|
+size|
+startX|
+startY|
+duration|
+tagCount|
+actDelay|
+file|
+state|
