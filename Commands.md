@@ -28,18 +28,18 @@ proj|tags=circle|speed=3|angle=15.1 * n
 This command can take any of the following parameters, but should be in the PROPERTY=EQUATION format  
 Property|Description
 ---|---
-tags|a list of tags
-angle|the angle of movement in degrees (counterclockwise from the right)
-speed|
-xPos|
-yPos|
-xVel|
-yVel|
-size|
-startX|
-startY|
-duration|
-tagCount|
-actDelay|
-file|
-state|
+`tags`|comma separated list of tags
+`angle`|the angle of movement in degrees (counterclockwise from the right)
+`speed`|speed in pixels/frame
+`xPos`|x position (overrides angle and speed)
+`yPos`|y position (overrides angle and speed)
+`xVel`|x velocity (overrides angle, speed, xPos, and yPos)
+`yVel`|y velocity (overrides angle, speed, xPos, and yPos)
+`size`|radius (or half width of laser)
+`startX`|starting x position
+`startY`|starting y position
+`duration`|lifespan in frames, or -1 for infinity
+`tagCount`|number of times the tag effect is applied, or -1
+`actDelay`|number of frames before the projectile can collide with player, or -1
+`file`|which image to use (see [https://github.com/user32121/BarrageDocs/wiki/Projectile-images])
+`state`|an arbitrary number, mainly used by [https://github.com/user32121/BarrageDocs/wiki/Variables](LSTATE)
