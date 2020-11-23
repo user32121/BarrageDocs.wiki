@@ -1,4 +1,3 @@
-## Equations
 ### Any parameter passed to a command is an equation  
 Equations tokens are space-separated and all values are either an operator or an operand.
 
