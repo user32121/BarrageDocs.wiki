@@ -4,6 +4,8 @@ A bullet hell game that uses a script to control everything.
 ***
 
 ## Overview
+This page was written for file format v2.0
+
 A simple spiral can be created in 3 lines:  
 ```
 proj|tags=circle|speed=3|angle=10 * n
