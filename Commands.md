@@ -17,6 +17,7 @@ Command | Parameter Count | Description
 `rng`|1|sets the seed for the random number generator to `#1`
 `visual`|0|enables visual mode where the player can't lose
 `freeze`|1|freezes the player for `#1` seconds
+`text`|1|displays some text on the screen
 `:name`|NA|creates a label with the name "name"
 
 ***
