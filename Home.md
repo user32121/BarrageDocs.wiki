@@ -1,7 +1,7 @@
 # Barrage
 A bullet hell game that uses a script to control everything.
 
-This page was written for spawn pattern file format v2.0
+This page was written for spawn pattern file format v2.1
 ***
 
 ## Overview
